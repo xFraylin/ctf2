@@ -25,7 +25,7 @@ def index():
     """
     invite_code = None
     if request.method == "POST":
-        invite_code = request.form.get("invite_code", "")
+        invite_code = request.form.get("invite_code")
     return render_template("invite_home.html", invite_code=invite_code)
 
 
